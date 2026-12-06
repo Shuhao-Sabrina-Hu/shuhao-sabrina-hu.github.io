@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ad797e">
+  <meta name="description" content="Shuhao Hu — learning designer and Purdue LDT graduate student exploring thoughtful learning experiences, human–AI collaboration, and teacher agency.">
+  <title>Shuhao Hu — Learning, thoughtfully designed.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="Shuhao Hu, home">
+      <svg class="brand-flower" viewBox="0 0 80 80" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5"><path d="M40 38C21 31 22 12 32 15c8 2 8 14 8 23C37 16 52 7 57 17c4 8-7 15-17 21C62 24 77 35 68 43c-7 6-18 1-28-5C62 44 64 61 53 62c-10 0-12-14-13-24C40 60 23 68 20 57c-3-9 11-16 20-19C18 47 7 34 16 28c8-5 17 4 24 10Z"/><path d="M40 43c-3 12-2 22 4 32M40 61c10-13 19-8 12-2-4 4-8 4-12 2"/></g><circle cx="40" cy="38" r="6" fill="currentColor"/></svg>
+      <span>Shuhao Hu<span class="brand-sub">A LEARNING DESIGN PORTFOLIO</span></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-navigation">Menu <span aria-hidden="true">+</span></button>
+    <div class="sidebar-content" id="site-navigation">
+      <p class="side-intro">A curious mind.<br>A thoughtful approach.<br>Learning at the center.</p>
+      <nav aria-label="Main navigation">
+        <a href="#work">Selected work <span aria-hidden="true">✳</span></a>
+        <a href="#research">Research</a>
+        <a href="#about">A little about me</a>
+        <a href="#contact">Get in touch</a>
+      </nav>
+      <a class="cv-link" href="https://drive.google.com/file/d/1fQhhYjkNa0MGDk2B5Nl-sKcPYYuv3_DU/view" target="_blank" rel="noopener noreferrer">View my CV <span class="new-tab-note">(new tab)</span></a>
+      <div class="side-bottom"><span>PURDUE UNIVERSITY</span><p>Learning Design &amp; Technology<br>West Lafayette, Indiana</p><a href="mailto:hu1113@purdue.edu">Say hello</a></div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="board-top"><span>THE LEARNING DESIGN STUDIO</span><span>IDEAS · PEOPLE · POSSIBILITIES</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow light">HELLO, I'M</p>
+        <h1 id="hero-title">Shuhao<br><em>Hu.</em></h1>
+        <p class="hero-description">Learning, thoughtfully<br>designed.</p>
+        <a class="scribble-link" href="#work">Explore my work<svg viewBox="0 0 280 72" aria-hidden="true"><path d="M265 32C266 7 70-6 18 24-32 57 115 76 224 60c72-11 47-41-4-45"/></svg></a>
+      </div>
+      <div class="collage" aria-label="Interactive inspiration board">
+        <button class="polaroid portrait-card draggable" type="button" data-go="about" aria-label="Meet Shuhao. Drag to arrange, or press arrow keys to move." aria-describedby="board-help">
+          <span class="tape" aria-hidden="true"></span><img src="assets/shuhao-portrait.jpg" alt="Shuhao Hu smiling beside flowers" width="735" height="1144" fetchpriority="high"><span class="handwriting">the human behind the work ♡</span>
+        </button>
+        <button class="polaroid farm-card draggable" type="button" data-project="farmsignal" aria-label="Explore FarmSignal. Drag to arrange, or press arrow keys to move." aria-describedby="board-help">
+          <span class="pin" aria-hidden="true"></span><img src="assets/farmsignal.svg" alt="Illustrated farm network with sensor, relay, and gateway" width="720" height="540"><span class="handwriting">small signals, big discoveries</span>
+        </button>
+        <button class="polaroid research-card draggable" type="button" data-go="research" aria-label="Explore my research. Drag to arrange, or press arrow keys to move." aria-describedby="board-help">
+          <img src="assets/research-notes.svg" alt="Illustrated notebook about human judgment and AI" width="720" height="540"><span class="handwriting">always asking why...</span>
+        </button>
+        <span class="collage-spark" aria-hidden="true">✳</span>
+      </div>
+      <div class="sticky-note"><span class="tape" aria-hidden="true"></span><p>Made with curiosity,<br>care, and a little AI.</p><svg viewBox="0 0 85 18" aria-hidden="true"><path d="M4 11c20-9 48-6 76-7M11 16c17-6 36-4 57-6"/></svg></div>
+      <div class="board-bottom"><span id="board-help">A little room to play. Drag the cards.</span><button id="reset-board" type="button">Reset board</button><a href="#work">Scroll to discover</a></div>
+      <p class="sr-only" aria-live="polite" id="board-status"></p>
+    </section>
+
+    <div class="intro-strip"><span class="asterisk" aria-hidden="true">✳</span><p>I design learning experiences and explore how<br class="desktop-break"> <em>people and AI can think better together.</em></p><span class="strip-note handwriting">Thoughtful by design.</span></div>
+
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">FROM MY WORKTABLE</p><h2 id="work-title">Ideas put <em>into practice.</em></h2></div><p>A selection of curriculum, workshops,<br>and learning experiences.</p></div>
+      <div class="work-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button class="active" aria-pressed="true" data-filter="all">All work</button><button aria-pressed="false" data-filter="curriculum">Curriculum</button><button aria-pressed="false" data-filter="ai">AI &amp; learning</button><button aria-pressed="false" data-filter="media">Media &amp; OER</button></div><span class="result-count" id="project-count" aria-live="polite">4 projects</span></div>
+      <div class="project-grid">
+        <article class="project" data-categories="curriculum ai">
+          <button class="project-image farm-preview" data-project="farmsignal" aria-label="Read the FarmSignal case study"><img src="assets/farmsignal.svg" alt="Illustrated cover: a farm wireless communication network" width="720" height="540" loading="lazy"><span class="image-action">Open case study</span></button>
+          <div class="project-meta"><span>CURRICULUM DESIGN · GRADES 6–8</span><span>2026</span></div><h3><button data-project="farmsignal">FarmSignal</button></h3><p>From message relay to network design. A hands-on, six-lesson introduction to wireless communication on farms.</p><button class="text-button" data-project="farmsignal">Read the story <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="project" data-categories="ai">
+          <button class="project-image writing-preview" data-project="writing" aria-label="Read about the AI-assisted academic writing workshop"><img src="assets/writing-workshop.svg" alt="Illustrated cover: annotated writing drafts" width="720" height="540" loading="lazy"><span class="image-action">Open case study</span></button>
+          <div class="project-meta"><span>WORKSHOP DESIGN &amp; FACILITATION</span><span>2025–26</span></div><h3><button data-project="writing">Writing with AI, thinking for yourself.</button></h3><p>A student-centered academic writing workshop, from learning objectives to facilitation and participant feedback.</p><button class="text-button" data-project="writing">Read the story <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="project compact-project" data-categories="media ai">
+          <div class="small-art media-art" aria-hidden="true"><div class="media-paper"><span>LEARN. TRY. REFLECT.</span><svg viewBox="0 0 190 70"><rect x="1" y="1" width="188" height="68" rx="4"/><path d="m83 23 22 13-22 13Z"/><path d="M12 59h165"/></svg><span class="handwriting">a little more interactive</span></div><span class="media-sticker">H5P</span></div>
+          <div class="project-meta"><span>INSTRUCTIONAL MEDIA · OER</span><span>ONGOING</span></div><h3><button data-project="media">More ways to learn.</button></h3><p>Instructional videos, interactive H5P materials, and open educational resources at Purdue.</p><button class="text-button" data-project="media">Explore the work <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="project compact-project" data-categories="ai">
+          <div class="small-art vocabulary-art" aria-hidden="true"><span class="word-tile tile-one">discover</span><span class="word-tile tile-two">connect</span><span class="word-tile tile-three">play</span><span class="vocab-star">✳</span></div>
+          <div class="project-meta"><span>EXPLORATORY RESEARCH · POSTER</span><span>2025</span></div><h3><button data-project="vocabulary">A playful way back to words.</button></h3><p>Exploring AI-generated interactive games for vocabulary review and learner engagement.</p><button class="text-button" data-project="vocabulary">Explore the work <span aria-hidden="true">+</span></button>
+        </article>
+      </div>
+      <p class="art-note">Project covers are original illustrations inspired by the work.</p>
+      <noscript><p>For full project descriptions, <a href="https://sites.google.com/view/bellas-ldt-portfolio/projects">visit my original portfolio</a>.</p></noscript>
+    </section>
+
+    <section class="research-section section" id="research" aria-labelledby="research-title">
+      <div class="research-intro"><p class="eyebrow">QUESTIONS WORTH EXPLORING</p><h2 id="research-title">Human judgment.<br><em>New possibilities.</em></h2><p>How can we design AI-supported learning that strengthens teacher judgment and agency?</p><p class="muted">My research interests include human–AI collaboration, AI literacy, multilingual learners, and middle school STEM learning design.</p><span class="handwriting research-margin">Keep the human in the loop.</span><svg class="loop-doodle" viewBox="0 0 190 90" fill="none" aria-hidden="true"><path d="M4 46c33-58 88-15 85 5-5 40-69 15-57-10 12-24 91-38 117-19 35 25-19 64-38 34-17-25 37-45 70-19"/></svg></div>
+      <div class="research-list">
+        <details open><summary><span><small>SYSTEMATIC REVIEW · MAY 2026–PRESENT</small>AI voice &amp; learning</span><span class="expand" aria-hidden="true">+</span></summary><div class="details-body"><p>As a graduate student researcher supervised by Dr. Marisa Exter, I screen studies in Covidence, document decisions, and participate in weekly calibration discussions on AI-generated voice in learning.</p></div></details>
+        <details><summary><span><small>SYSTEMATIC REVIEW · UNDER REVIEW</small>From CALL to generative AI</span><span class="expand" aria-hidden="true">+</span></summary><div class="details-body"><p>Co-author of a systematic review of cognitive and metacognitive support in technology-assisted language learning. My contributions include abstract and full-text screening and assessing uncertain records for eligibility.</p><p class="status-label">Manuscript under review</p></div></details>
+        <details><summary><span><small>QUALITATIVE RESEARCH · MAY–JUNE 2026</small>Purdue Puentes Project</span><span class="expand" aria-hidden="true">+</span></summary><div class="details-body"><p>Prepared transcripts for qualitative analysis and used NVivo to code attitudes, concerns, and emerging issues in a project with Latino families, maintaining organized and confidential documentation.</p></div></details>
+        <details><summary><span><small>INDEPENDENT STUDY · 2024–2025</small>Digital literacy in Business English</span><span class="expand" aria-hidden="true">+</span></summary><div class="details-body"><p>Designed a questionnaire study at Zhejiang Wanli University on perceived learning and self-rated digital tool proficiency after livestreaming competitions. Analyzed 24 usable responses in SPSS and developed implications for technology-mediated learning.</p></div></details>
+      </div>
+      <div class="research-footnotes"><div><p class="eyebrow">SHARING WHAT I LEARN</p><h3>In conversation.</h3></div><div><p><strong>Beyond the AI-Generated Map</strong><br>Human Judgment in AI-Supported Curriculum Design<br><span>Purdue AI in P-12 Education Conference · November 2, 2026</span></p><p><strong>Keeping Learners Thinking with AI</strong><br>Lessons from a Systematic Review of Language Learning<br><span>Purdue AI in P-12 Education Conference · November 2026</span></p></div></div>
+      <details class="publications"><summary>Publications &amp; submissions <span class="expand" aria-hidden="true">+</span></summary><div class="details-body"><p><span class="pub-status">PUBLISHED · 2024</span>Li, H., &amp; Hu, S. (2024). Error analysis in English writing by Chinese graduate students with non-English majors pursuing master’s degrees: Insights from a descriptive linguistics. <em>European Online Journal of Natural and Social Sciences, 13</em>(3), 167–187.</p><p><span class="pub-status">MANUSCRIPT UNDER REVIEW</span>Li, B., Luo, T., Zhang, Y., Hu, S., Chan, W. S., Yang, M., &amp; Bahari, A. (2026). Cognitive and metacognitive support in technology-assisted language learning: A systematic review from CALL to generative AI.</p><p><span class="pub-status">SUBMITTED · DECISION PENDING</span>Hu, S., Kuleshov, Y. A., Lee, D., Shrock, L., &amp; Zhang, Y. (2026). From message relay to network design: A hands-on farm wireless communication sequence for a middle school classroom. Research brief submitted to the Indiana STEM Education Conference, Purdue University, January 14, 2027.</p></div></details>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="about-photo"><div class="tape" aria-hidden="true"></div><img src="assets/shuhao-portrait.jpg" alt="Shuhao in a flower garden" width="735" height="1144" loading="lazy"><p class="handwriting">Hi, I'm Shuhao. Nice to meet you!</p></div>
+      <div class="about-copy"><p class="eyebrow">THE PERSON BEHIND THE PROCESS</p><h2 id="about-title">Curiosity is<br><em>my starting point.</em></h2><p>I’m an M.S.Ed. student in Learning Design &amp; Technology at Purdue University. I bring together instructional design and research on human–AI collaboration in education.</p><p>My goal is to create thoughtful, research-informed learning experiences that use technology ethically, inclusively, and effectively.</p><div class="education"><div><span>2025–2027</span><p><strong>Purdue University</strong><br>M.S.Ed., Learning Design &amp; Technology<br><span>Expected May 2027</span></p></div><div><span>2021–2025</span><p><strong>Zhejiang Wanli University</strong><br>B.A., Business English</p></div></div><a class="pill-link" href="https://drive.google.com/file/d/1fQhhYjkNa0MGDk2B5Nl-sKcPYYuv3_DU/view" target="_blank" rel="noopener noreferrer">View full CV <span class="new-tab-note">(new tab)</span></a></div>
+      <div class="toolbox"><p class="eyebrow">IN MY TOOLBOX</p><div><span>Curriculum development</span><span>Systematic reviews</span><span>H5P</span><span>Covidence</span><span>NVivo</span><span>SPSS</span><span>Accessibility review</span><span>Program evaluation</span></div></div>
+      <div class="certifications"><div><p class="eyebrow">ALWAYS LEARNING</p><h3>A growing practice.</h3></div><div class="certificate-links"><a href="https://drive.google.com/file/d/13PD_6ADprA3FehXjZnFJaOxQ130V0mu4/view" target="_blank" rel="noopener noreferrer">Apple Teacher <span>View certificate</span></a><a href="https://drive.google.com/file/d/19eVnuUvszpC03QFuRPkGm1A50TOSe-6n/view" target="_blank" rel="noopener noreferrer">CITI Training <span>View certificate</span></a><a href="https://drive.google.com/file/d/1TGcnh3fGnvExFpqavUtuD5nlyUXezcO7/view" target="_blank" rel="noopener noreferrer">Quality Matters <span>View certificate</span></a><a href="https://drive.google.com/file/d/1V20wIA1yhEjtdNIx_PHTDpfzbiWKK4Fe/view" target="_blank" rel="noopener noreferrer">Purdue Technology Badge <span>View certificate</span></a></div></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><span class="contact-flower" aria-hidden="true">✳</span><p class="eyebrow">GOOD WORK STARTS WITH A CONVERSATION</p><h2 id="contact-title">Let’s make room<br>for <em>good ideas.</em></h2><p>Learning design, research, or a question worth exploring.<br>I’d love to hear from you.</p><a class="contact-email" href="mailto:hu1113@purdue.edu">hu1113@purdue.edu</a><span class="handwriting contact-note">A note is always welcome.</span></section>
+    <footer><p>© <span id="year">2026</span> Shuhao Hu <span>Made with intention.</span></p><button id="motion-toggle" aria-pressed="false">Reduce motion</button><a href="#home">Back to the top</a></footer>
+  </main>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span>FROM THE WORKTABLE</span><button class="dialog-close" aria-label="Close project">Close <span aria-hidden="true">×</span></button></div><div id="dialog-content"></div></dialog>
+
+  <template id="project-farmsignal"><div class="dialog-cover"><img src="assets/farmsignal.svg" alt="Illustrated farm network map" width="720" height="540"></div><div class="dialog-copy"><p class="eyebrow">CURRICULUM DESIGN · JUNE–AUGUST 2026</p><h2 id="dialog-title">FarmSignal</h2><p class="dialog-lead">A middle school wireless communication curriculum.</p><div class="case-facts"><p><span>PROGRAM</span>IoT4Ag AgBridge, Purdue</p><p><span>ROLE</span>Curriculum Developer</p><p><span>LEARNERS</span>Grades 6–8</p></div><h3>The context</h3><p>The IoT4Ag AgBridge program brings agricultural technology research into K–12 classrooms. In a three-member team mentored by Dr. Yaguang Zhang, I helped create a six-lesson instructional kit, moving from relaying a message to designing a wireless network.</p><h3>What I contributed</h3><p>I developed all instructional materials for Lessons 1–3 and the teacher and student guides for Lessons 4–6. I also coordinated meetings, logistics, and notes between our team and mentors.</p><h3>Designing for the classroom</h3><p>We revised the materials with faculty, engineers, curriculum specialists, and a K–12 teacher to address learner needs, classroom constraints, and lesson sequencing. I designed a team-based network challenge in which students apply sensor, relay, and gateway constraints to farm scenarios and maps.</p><blockquote>AI can help draft a learning experience. Human judgment makes it fit the learner.</blockquote><h3>AI and human judgment</h3><p>I used generative AI for initial drafts, then conducted second reviews of teachers’ AI-assisted revisions, checking for accuracy, pedagogical fit, and classroom usability.</p><h3>Where it led</h3><p>I presented the kit at the program showcase. This experience became the basis for my presentation “Beyond the AI-Generated Map” at the 2026 Purdue AI in P-12 Education Conference.</p><p>I also co-authored a research brief on curriculum development and proposed classroom research, submitted to the January 2027 Indiana STEM Education Conference.</p><p class="status-label">Conference submission · Decision pending</p><a class="source-link" href="https://sites.google.com/view/bellas-ldt-portfolio/projects" target="_blank" rel="noopener noreferrer">View the original project entry</a></div></template>
+  <template id="project-writing"><div class="dialog-cover"><img src="assets/writing-workshop.svg" alt="Illustrated writing drafts with handwritten annotations" width="720" height="540"></div><div class="dialog-copy"><p class="eyebrow">WORKSHOP DESIGN · 2025–2026</p><h2 id="dialog-title">AI-assisted academic writing</h2><p class="dialog-lead">A student-centered workshop on using AI tools to support academic writing.</p><div class="case-facts"><p><span>CONTEXT</span>Purdue LDT course project</p><p><span>ROLE</span>Designer &amp; Facilitator</p></div><h3>From objectives to experience</h3><p>I was responsible for the full design and delivery of the workshop. I wrote learning objectives, sequenced the activities, and prepared facilitation supports for a student-centered session.</p><h3>Learning from participants</h3><p>I collected participant feedback to evaluate the workshop and inform revisions to the experience.</p><a class="source-link" href="https://sites.google.com/view/bellas-ldt-portfolio/projects" target="_blank" rel="noopener noreferrer">View the original project entry</a></div></template>
+  <template id="project-media"><div class="dialog-copy"><p class="eyebrow">INSTRUCTIONAL MEDIA &amp; OER · AUGUST 2025–PRESENT</p><h2 id="dialog-title">More ways to learn.</h2><p class="dialog-lead">Building open, interactive learning resources.</p><div class="case-facts"><p><span>ROLE</span>Volunteer Research Assistant</p><p><span>SUPERVISOR</span>Dr. Marisa Exter</p><p><span>CONTEXT</span>Purdue University</p></div><h3>The work</h3><p>This ongoing project develops openly available resources for an open educational resources platform.</p><ul><li>Produce instructional videos to project specifications using AI-assisted production tools.</li><li>Develop interactive H5P learning materials.</li><li>Upload and organize resources on the OER platform.</li></ul><p class="status-label">Ongoing work</p><a class="source-link" href="https://sites.google.com/view/bellas-ldt-portfolio/projects" target="_blank" rel="noopener noreferrer">View the original project entry</a></div></template>
+  <template id="project-vocabulary"><div class="dialog-copy"><p class="eyebrow">RESEARCH-IN-PROGRESS POSTER · 2025</p><h2 id="dialog-title">A playful way back to words.</h2><p class="dialog-lead">AI-generated interactive games for vocabulary review.</p><div class="case-facts"><p><span>VENUE</span>AGSERS, Purdue University</p><p><span>FORMAT</span>Research-in-progress poster</p></div><h3>A question to explore</h3><p>This project explores how AI-generated interactive games can support vocabulary review and learner engagement.</p><h3>Sharing work in progress</h3><p>I presented the work as a research-in-progress poster at the 2025 Annual Graduate Student Educational Research Symposium at Purdue University.</p><a class="source-link" href="https://sites.google.com/view/bellas-ldt-portfolio/projects" target="_blank" rel="noopener noreferrer">View the original project entry</a></div></template>
+</body>
+</html>
