@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" role="img" aria-labelledby="title desc">
+  <title id="title">FarmSignal curriculum illustration</title>
+  <desc id="desc">A hand-drawn farm map connects a field sensor to a relay and gateway.</desc>
+  <defs>
+    <pattern id="paper" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22H22V0" fill="none" stroke="#d9d2c3" stroke-width=".55" opacity=".38"/></pattern>
+    <pattern id="rows" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path d="M0 0V15" stroke="#546253" opacity=".32" stroke-width="4"/></pattern>
+    <pattern id="wheat" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M9 15V5m0 5L5 6m4 2 4-4" fill="none" stroke="#9b7f48" stroke-width="1.2"/></pattern>
+  </defs>
+  <rect width="720" height="540" fill="#efeade"/>
+  <rect x="20" y="20" width="680" height="500" fill="#f7f3e9"/>
+  <rect x="20" y="20" width="680" height="500" fill="url(#paper)"/>
+  <text x="50" y="76" fill="#453d38" font-family="Georgia,serif" font-size="37">FarmSignal</text>
+  <text x="52" y="102" fill="#746c60" font-family="sans-serif" font-size="12" letter-spacing="2.2">LEARNING THROUGH CONNECTION</text>
+  <g transform="translate(612 69)" stroke="#b28d49" fill="none" stroke-width="2" stroke-linecap="round">
+    <circle r="17" fill="#e6d096" stroke="none"/><path d="M0-29V-23M0 23V29M-29 0H-23M23 0H29M-21-21-17-17M17 17l4 4M-21 21-17 17M17-17l4-4"/>
+  </g>
+  <path d="M44 356 171 294 253 331 386 264 504 306 674 220V473H44Z" fill="#e1dfce" opacity=".7"/>
+  <path d="m80 256 147-75 130 63-151 80Z" fill="#a7b39a" stroke="#546253" stroke-width="1.5"/>
+  <path d="m80 256 147-75 130 63-151 80Z" fill="url(#rows)"/>
+  <path d="m230 339 145-73 128 64-146 76Z" fill="#d3b77b" stroke="#b59b64" stroke-width="1.5"/>
+  <path d="m230 339 145-73 128 64-146 76Z" fill="url(#wheat)"/>
+  <path d="m437 210 103-53 105 50-104 55Z" fill="#c4cdb7" stroke="#7e8f70" stroke-width="1.5"/>
+  <path d="m447 214 101-51m-74 63 101-51m-74 63 101-51" stroke="#8e9f7b" stroke-width="4"/>
+  <path d="M107 411c47-20 57-46 95-59s58 6 91-12 35-45 79-53 53 0 92-24 54-35 102-30" stroke="#d8cfbd" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M107 411c47-20 57-46 95-59s58 6 91-12 35-45 79-53 53 0 92-24 54-35 102-30" stroke="#f7f3e9" stroke-width="3" fill="none" stroke-dasharray="5 7"/>
+  <g transform="translate(536 321)">
+    <path d="M-44 9 0-27 44 9v62h-88Z" fill="#af7b80" stroke="#725451" stroke-width="2"/>
+    <path d="M-51 11 0-32 52 11" fill="none" stroke="#453d38" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-18 32h36v39h-36Z" fill="#f7f3e9" stroke="#725451" stroke-width="1.5"/>
+    <path d="m-16 35 31 33m0-33L-16 68M0 32v39" stroke="#af7b80" stroke-width="2"/>
+    <rect x="-9" y="-5" width="18" height="18" fill="#f7f3e9"/>
+    <path d="M0-5v18M-9 4H9" stroke="#725451" stroke-width="1.5"/>
+  </g>
+  <path d="M182 276Q258 124 376 211T558 296" fill="none" stroke="#725451" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5 7"/>
+  <g fill="#f7f3e9" stroke="#546253" stroke-width="2.5">
+    <circle cx="182" cy="276" r="14"/><circle cx="376" cy="211" r="14"/><circle cx="558" cy="296" r="14"/>
+  </g>
+  <g fill="#546253"><circle cx="182" cy="276" r="5"/><circle cx="376" cy="211" r="5"/><circle cx="558" cy="296" r="5"/></g>
+  <g font-family="sans-serif" font-size="15" fill="#453d38">
+    <text x="133" y="352" transform="rotate(-5 133 352)">sensor</text><text x="359" y="177" transform="rotate(4 359 177)">relay</text><text x="581" y="296" transform="rotate(-4 581 296)">gateway</text>
+  </g>
+  <g fill="none" stroke="#7d826b" stroke-width="1.2" stroke-linecap="round"><path d="m159 335 15-40m190-107 6 8m208 93-7 2"/></g>
+  <path d="M50 467h620" stroke="#bdb7a8" stroke-width="1"/>
+  <text x="51" y="493" font-family="sans-serif" font-size="13" fill="#6a6d5b">A hands-on wireless communication curriculum</text>
+  <text x="668" y="493" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#6a6d5b">Grades 6–8</text>
+</svg>
