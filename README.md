@@ -1,30 +1,48 @@
 # Shuhao Hu — Learning Design Portfolio
 
-A personal portfolio of learning design projects, research, and professional development. Built with HTML, CSS, and JavaScript, with responsive layouts, draggable collage cards, project filters, and accessible case-study dialogs.
+Live site: https://shuhao-sabrina-hu.github.io/
 
-## Preview locally
+A personal learning design portfolio with an illustrated bookshelf homepage,
+accessible project dialogs, a gently animated blossom canopy, selective text
+emphasis, and a draggable companion based on Fantuan, the owner's cat.
 
-Open `index.html` in a browser, or run:
+## Publishing and editing
 
-```sh
-python3 -m http.server 4173 --bind 127.0.0.1
-```
+GitHub Pages publishes `main` from `/(root)`. No build server, framework, backend
+or external runtime service is required.
 
-Then visit `http://127.0.0.1:4173/`.
+The published `index.html` includes the page structure, styles and interaction
+scripts together. Images, favicon and fonts remain in the existing `assets/`
+directory. Keep those assets when updating the homepage. The separate legacy
+`style.css` and `app.js` are retained for history but are not loaded by this edition.
 
-## Edit the site
+Editable modular source and a standalone preview are maintained alongside the
+local portfolio project. Make changes in those source files and regenerate the
+publishing edition, preserving the script order and bundled notices.
 
-- `index.html`: introduction, projects, research, education, contact details, and case-study templates.
-- `style.css`: typography, colors, layout, and responsive behavior.
-- `app.js`: cards, filters, dialogs, navigation, and motion preferences.
-- `assets/`: portrait, original illustrative project covers, favicon, and locally hosted fonts.
+## Interaction and accessibility
 
-The site needs no build step or backend. To publish with GitHub Pages, select **Deploy from a branch**, **main**, and **/(root)** in the repository's Pages settings.
+Project cards open keyboard-accessible dialogs. Fantuan can be dragged with a
+pointer or moved with the arrow keys when focused; clicking or pressing Enter
+makes the cat wave. Minimize and restore controls keep it optional, and the last
+position is saved locally. It hides while a project dialog is open.
 
-## Assets and references
+The Reduce motion control and system preference pause decorative animation.
+The portrait remains above the blossom canopy. Mobile layouts use lighter motion.
 
-The portrait and portfolio content come from [Shuhao Hu's original portfolio](https://sites.google.com/view/bellas-ldt-portfolio/home). Project covers are original illustrations, not screenshots of project artifacts. The visual direction is inspired by [MotionSites Pottery Studio](https://motionsites.ai/?prompt=pottery-studio); the code and illustrations were independently created.
+## Credits
 
-DM Sans, DM Serif Display, and Caveat are distributed under the SIL Open Font License. Their copyright notices and licenses are retained in `assets/fonts/OFL-*.txt`.
+Portfolio copy and the portrait come from the owner's original Google Sites:
+https://sites.google.com/view/bellas-ldt-portfolio/home . CV and certificate links
+retain their existing Google Drive access settings.
 
-CV and certificate links point to existing Google Drive files; access remains controlled by the owners of those files.
+The bookshelf is inspired by MotionSites Folio Books Hero, with original book
+illustrations. Fantuan is an original SVG illustration based on the owner's cat
+photo. Oil Motion's interaction-design guidance informed the companion, implemented
+with native SVG/CSS rather than generated video.
+
+Neon Logo, Glow Cursor and Depth Text are adapted from React Bits. The tree is
+adapted from Originkit's Moonlit Petals. Source links and applicable terms are
+preserved in the third-party-notices comment at the end of `index.html`.
+
+DM Sans, DM Serif Display and Caveat font licenses remain in `assets/fonts/OFL-*.txt`.
